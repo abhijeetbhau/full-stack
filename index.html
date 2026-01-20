@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Full Stack Web Development</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(0, 0, 0, .6);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        nav h1 {
+            background: linear-gradient(90deg, #00dbde, #fc00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            margin-left: 15px;
+            padding: 8px 18px;
+            border-radius: 20px;
+            background: #00eaff;
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            animation: fadeUp 1.2s;
+        }
+
+        .hero img {
+            width: 55%;
+            max-width: 480px;
+            margin: 30px 0;
+            border-radius: 20px;
+            box-shadow: 0 25px 40px rgba(0, 0, 0, .5);
+        }
+
+        /* CONTENT BLOCKS */
+        .section {
+            padding: 50px 80px;
+        }
+
+        .block {
+            background: rgba(255, 255, 255, .12);
+            backdrop-filter: blur(12px);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, .4);
+            animation: slideUp 1s;
+        }
+
+        .block h2 {
+            color: #00eaff;
+        }
+
+        .block ul {
+            padding-left: 20px;
+        }
+
+        .block ul li {
+            margin: 6px 0;
+        }
+
+        /* FORMS */
+        .form-section {
+            padding: 80px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .form-box {
+            width: 360px;
+            background: rgba(255, 255, 255, .15);
+            backdrop-filter: blur(14px);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 25px 40px rgba(0, 0, 0, .4);
+            animation: zoomIn 1s;
+        }
+
+        .form-box h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .form-box input {
+            width: 100%;
+            margin: 10px 0;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .form-box button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 20px;
+            background: #00eaff;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes zoomIn {
+            from {
+                opacity: 0;
+                transform: scale(.7);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h1>FullStack</h1>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#login">Login</a>
+            <a href="#register">Register</a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <div id="home" class="hero">
+        <h2>Full Stack Web Development</h2>
+        <p>Frontend • Backend • Database</p>
+        <img src="fullstack.png" alt="Full Stack Development">
+    </div>
+
+    <div class="section">
+
+        <div class="block">
+            <h2>Frontend Development</h2>
+            <p>
+                Frontend development focuses on the user interface and user experience.
+                It ensures that the website is visually attractive and responsive.
+            </p>
+            <ul>
+                <li>HTML for structure</li>
+                <li>CSS for styling and animations</li>
+                <li>JavaScript for interactivity</li>
+                <li>React, Angular, Vue frameworks</li>
+            </ul>
+        </div>
+
+        <div class="block">
+            <h2>Backend Development</h2>
+            <p>
+                Backend development manages server-side logic and communication
+                between frontend and database.
+            </p>
+            <ul>
+                <li>Handles APIs and authentication</li>
+                <li>Languages: Java, Python, Node.js</li>
+                <li>Frameworks: Spring Boot, Django</li>
+            </ul>
+        </div>
+
+        <div class="block">
+            <h2>Database Information</h2>
+            <p>
+                Databases store and manage application data securely.
+            </p>
+            <ul>
+                <li>MySQL, PostgreSQL</li>
+                <li>MongoDB, Firebase</li>
+                <li>CRUD operations</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- LOGIN -->
+    <div id="login" class="form-section">
+        <div class="form-box">
+            <h2>Login</h2>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+        </div>
+    </div>
+
+    <!-- REGISTER -->
+    <div id="register" class="form-section">
+        <div class="form-box">
+            <h2>Register</h2>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <input type="password" placeholder="Confirm Password">
+            <button>Register</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
